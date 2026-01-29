@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高顿咨询2026年Q1财税课程总览</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a3a8f 0%, #2a56c6 100%);
+            color: white;
+            padding: 30px 0;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(26, 58, 143, 0.2);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 30px;
+        }
+        
+        .logo-title h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .logo-title p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 4px solid #ffd700;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+        
+        .contact-info p {
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+        
+        .contact-info a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .category-nav {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .category-nav h2 {
+            margin-bottom: 15px;
+            color: #1a3a8f;
+            border-bottom: 2px solid #f0f2f5;
+            padding-bottom: 10px;
+        }
+        
+        .category-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .category-tag {
+            padding: 8px 16px;
+            background-color: #f0f5ff;
+            border-radius: 20px;
+            color: #1a3a8f;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 1px solid #d6e4ff;
+        }
+        
+        .category-tag:hover, .category-tag.active {
+            background-color: #1a3a8f;
+            color: white;
+        }
+        
+        .category-section {
+            margin-bottom: 40px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .category-header {
+            background: linear-gradient(to right, #f0f5ff, #e6eeff);
+            padding: 15px 20px;
+            border-left: 5px solid #1a3a8f;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .category-header h3 {
+            color: #1a3a8f;
+            font-size: 20px;
+        }
+        
+        .course-count {
+            background-color: #1a3a8f;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 14px;
+        }
+        
+        .course-tabs {
+            display: flex;
+            border-bottom: 1px solid #e8e8e8;
+        }
+        
+        .course-tab {
+            padding: 12px 20px;
+            cursor: pointer;
+            font-weight: 500;
+            color: #666;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .course-tab.active {
+            color: #1a3a8f;
+            border-bottom-color: #1a3a8f;
+        }
+        
+        .course-content {
+            padding: 20px;
+            display: none;
+        }
+        
+        .course-content.active {
+            display: block;
+        }
+        
+        .course-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .course-table th {
+            background-color: #f8fafd;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+            color: #1a3a8f;
+            border-bottom: 1px solid #e8e8e8;
+        }
+        
+        .course-table td {
+            padding: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .course-table tr:hover {
+            background-color: #f9fbfe;
+        }
+        
+        .course-name {
+            font-weight: 600;
+            color: #1a3a8f;
+        }
+        
+        .course-details {
+            font-size: 13px;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        .course-type {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .type-face-to-face {
+            background-color: #e6f7ff;
+            color: #0066cc;
+        }
+        
+        .type-online {
+            background-color: #f6ffed;
+            color: #389e0d;
+        }
+        
+        .type-both {
+            background-color: #fff7e6;
+            color: #d46b08;
+        }
+        
+        /* 扣次列居中 */
+        .deduction {
+            font-weight: 600;
+            color: #1a3a8f;
+            text-align: center;
+        }
+        
+        /* 确保表头也居中 */
+        .course-table th:nth-child(5) {
+            text-align: center;
+        }
+        
+        .price {
+            font-weight: 600;
+            color: #d46b08;
+        }
+        
+        .highlight {
+            background-color: #fffbe6;
+            border-left: 3px solid #ffd700;
+            padding: 10px 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #e8e8e8;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-info {
+                margin-top: 20px;
+                width: 100%;
+            }
+            
+            .course-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo-title">
+                    <h1>高顿咨询2026年Q1财税课程总览</h1>
+                    <p>专业财税培训 · 助力企业成长 · 2026年第一季度课程全面开放报名</p>
+                </div>
+                <div class="contact-info">
+                    <h3>课程顾问：陈庆鹏</h3>
+                    <p>电话：<a href="tel:13580599424">13580599424</a></p>
+                    <p>邮箱：<a href="mailto:chenqingpeng@goldenfinance.com.cn">chenqingpeng@goldenfinance.com.cn</a></p>
+                    <p>欢迎咨询课程详情与报名事宜</p>
+                </div>
+            </div>
+        </header>
+        
+        <div class="highlight">
+            <p>📅 <strong>课程时间范围</strong>：2026年1月 - 2026年3月</p>
+            <p>📍 <strong>课程形式</strong>：面授课程覆盖全国30+城市，线上课程提供直播/录播多种形式</p>
+            <p>🎯 <strong>温馨提示</strong>：部分课程对A类账号/B类账号有畅听权限，详情请咨询课程顾问</p>
+            <p>📊 <strong>扣次说明</strong>："扣次"指使用企业学习账户课次权益</p>
+        </div>
+        
+        <div class="category-nav">
+            <h2>课程分类导航</h2>
+            <div class="category-tags">
+                <!-- 分类标签将通过JavaScript动态生成 -->
+            </div>
+        </div>
+        
+        <div id="courses-container">
+            <!-- 课程分类区域将通过JavaScript动态生成 -->
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 高顿咨询 版权所有 | 课程内容以实际开课为准，最终解释权归高顿咨询所有</p>
+            <p>咨询热线：13647903326 | 邮箱：xuzezhou@goldenfinance.com.cn</p>
+        </div>
+    </div>
+    
+    <script>
+        // 课程分类数据 - 基于全面分析两个课表整理
+        const courseCategories = [
+            {
+                id: 'vat',
+                name: '增值税专题',
+                description: '增值税政策解读、实操要点与场景应对',
+                courses: {
+                    faceToFace: [
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月13-14日', location: '苏州', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月13-14日', location: '杭州', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月14-15日', location: '青岛', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月15日', location: '广州', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月15-16日', location: '宁波', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月16日', location: '西安', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月16日', location: '佛山', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月20日', location: '厦门', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月20日', location: '北京', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月20-21日', location: '成都', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月20日', location: '济南', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月21日', location: '深圳', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '1月21日', location: '无锡', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月22-23日', location: '长沙', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月22-23日', location: '南昌', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月22-23日', location: '重庆', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月22-23日', location: '上海', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '1月28-29日', location: '合肥', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '3月17-18日', location: '郑州', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '3月19-20日', location: '昆明', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '3月20日', location: '中山', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税新政解读：从条款变化到落地要点精讲（1天）New', date: '3月24日', location: '武汉', duration: '1天', deduction: '1', price: '3000', details: '解读增值税最新政策条款变化与执行要点'},
+                        {name: '增值税实操要点：从条款到业务的场景化应对（2天）New', date: '3月26-27日', location: '乌鲁木齐', duration: '2天', deduction: '2', price: '4500', details: '聚焦增值税最新条款变化与执行细节'}
+                    ],
+                    online: [
+                        {name: '25年税务新政盘点&26年税改形势展望 New', date: '1月9日', location: '线上', duration: '1小时', deduction: '0.5', price: '1500', details: 'A/B类账号畅听，直播+回放'},
+                        {name: '2月新政解读与常见涉税问题盘点 New', date: '3月6日', location: '线上', duration: '1小时', deduction: '0.5', price: '1500', details: 'A/B类账号畅听，直播+回放'}
+                    ]
+                }
+            },
+            {
+                id: 'tax-compliance',
+                name: '税务合规与筹划',
+                description: '税务风险管理、合规体系建设与税务筹划',
+                courses: {
+                    faceToFace: [
+                        {name: '合同涉税一点通：28个高频场景大盘点 New', date: '3月11日', location: '上海', duration: '1天', deduction: '1', price: '3000', details: '系统掌握常见合同条款的涉税影响与优化方法'},
+                        {name: '电商企业税务合规整体规划与落地路径 New', date: '3月12-13日', location: '深圳', duration: '2天', deduction: '2', price: '4500', details: '破解业务落地难题，系统构建合规框架'},
+                        {name: '合同涉税一点通：28个高频场景大盘点 New', date: '3月19日', location: '佛山', duration: '1天', deduction: '1', price: '3000', details: '系统掌握常见合同条款的涉税影响与优化方法'},
+                        {name: '企业税务合规官研修班3.0 Hot', date: '3月26-28日', location: '扬州', duration: '3天3夜', deduction: '12', price: '19800', details: '三类权威大师倾囊相授，拓展视野'}
+                    ],
+                    online: [
+                        {name: 'GD©税务合规共学营', date: '3月10日起', location: '线上', duration: '4周', deduction: '18', price: '29800', details: '录播课程，需独立付费或扣次扣费'},
+                        {name: '企业所得税汇缴难点突破营 Hot', date: '2月25日起', location: '线上', duration: '7.5小时', deduction: '2', price: '4500', details: 'A类账号畅听，录播课程'},
+                        {name: '平台企业涉税新规实操要点与风险规避策略 New', date: '1月26日', location: '线上', duration: '3小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播+回放'},
+                        {name: '名家点拨: 2026年"两会"税收热点解读 Hot', date: '3月20日', location: '线上', duration: '3小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播+回放'},
+                        {name: '纳税信用协同: 社保统管新规下的风险防控 New', date: '3月24日', location: '线上', duration: '3小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播+回放'}
+                    ]
+                }
+            },
+            {
+                id: 'financial-bp',
+                name: '财务BP与经营分析',
+                description: '业务财务、经营分析、决策支持与业财融合',
+                courses: {
+                    faceToFace: [
+                        {name: '财务BP月度工作实战 New', date: '3月12-13日', location: '上海', duration: '2天', deduction: '3', price: '5800', details: '对准经营的月度管报敏捷输出，经营分析精准拆痛点'},
+                        {name: '财务BP月度工作实战 New', date: '3月17-18日', location: '成都', duration: '2天', deduction: '3', price: '5800', details: '对准经营的月度管报敏捷输出，经营分析精准拆痛点'},
+                        {name: '财务BP沟通实战：让财务建议被业务采纳（智学魔方版©）New', date: '3月19-20日', location: '长沙', duration: '2天', deduction: '2', price: '4500', details: '掌握精准切入业务痛点、提炼财务价值的沟通模型'},
+                        {name: '财务BP月度工作实战 New', date: '3月19-20日', location: '重庆', duration: '2天', deduction: '3', price: '5800', details: '对准经营的月度管报敏捷输出，经营分析精准拆痛点'},
+                        {name: '财务BP月度工作实战 New', date: '3月24-25日', location: '东莞', duration: '2天', deduction: '3', price: '5800', details: '对准经营的月度管报敏捷输出，经营分析精准拆痛点'},
+                        {name: 'GD©经营分析关键场景训战班 Hot', date: '3月19-20日', location: '苏州', duration: '2天', deduction: '3', price: '5800', details: '战略级分析力，场景化训战研讨'}
+                    ],
+                    online: [
+                        {name: 'GD©驱动战略达成的预算管理共学营 New', date: '1月6日起', location: '线上', duration: '4周', deduction: '18', price: '29800', details: '录播课程，需独立付费或扣次扣费'},
+                        {name: 'GD©驱动业绩增长的经营分析共学营 New', date: '1月13日起', location: '线上', duration: '4周', deduction: '18', price: '29800', details: '录播课程，需独立付费或扣次扣费'},
+                        {name: '业务行为的财务数据解析课：从数据到洞察 New', date: '1月21日', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A/B类账号畅听，直播+回放'},
+                        {name: '【热门回放】财务BP加速营 Hot', date: '3月16日起', location: '线上', duration: '50小时', deduction: '2', price: '4500', details: 'A/B类账号畅听，直播回放'},
+                        {name: '【热门回放】财务分析体系课 Hot', date: '3月5日起', location: '线上', duration: '18小时', deduction: '3', price: '5800', details: 'A类账号畅听，直播回放'},
+                        {name: '【热门回放】驱动企业经营的管理报表 Hot', date: '3月2日起', location: '线上', duration: '3小时', deduction: '0.5', price: '1500', details: 'A类账号畅听，直播回放'},
+                        {name: '电商行业财务BP全景课 New', date: '3月2日起', location: '线上', duration: '0.5-1小时/课', deduction: '3', price: '5800', details: 'A/B类账号畅听，录播课程'},
+                        {name: '大零售行业财务BP全景课 New', date: '3月2日起', location: '线上', duration: '0.5-1小时/课', deduction: '3', price: '5800', details: 'A/B类账号畅听，录播课程'}
+                    ]
+                }
+            },
+            {
+                id: 'ai-digital',
+                name: 'AI与数字化财务',
+                description: 'AI工具应用、财务数字化转型与智能财务',
+                courses: {
+                    faceToFace: [
+                        {name: '【标杆学习】复星AI财务场景应用与落地策略 New', date: '1月16日', location: '上海', duration: '1天', deduction: '2', price: '4500', details: '系统解码复星AI财务领域的典型应用场景'},
+                        {name: '零代码财务智能体开发工坊 New', date: '3月12-13日', location: '上海', duration: '2天', deduction: '2', price: '4500', details: '低门槛掌握零代码财务智能体开发底层方法论'},
+                        {name: '重塑财务影响力：AI赋能沟通与协同新范式 New', date: '3月17-18日', location: '深圳', duration: '2天', deduction: '2', price: '4500', details: '学习利用AI工具进行高效数据可视化与报告呈现'},
+                        {name: 'Excel+AI 财务赋能：数据处理、分析、可视化全链路实战 New', date: '3月17-18日', location: '北京', duration: '2天', deduction: '2', price: '4500', details: '塑造以数据为核心的业财融合思维'},
+                        {name: '财务+AI场景化效率提升实战营 New', date: '3月17-18日', location: '上海', duration: '2天', deduction: '2', price: '4500', details: '掌握主流AI效率工具的使用原理'},
+                        {name: '零代码财务智能体开发工坊 New', date: '3月17-18日', location: '广州', duration: '2天', deduction: '2', price: '4500', details: '低门槛掌握零代码财务智能体开发底层方法论'},
+                        {name: '零代码财务智能体开发工坊 New', date: '3月19-20日', location: '南昌', duration: '2天', deduction: '2', price: '4500', details: '低门槛掌握零代码财务智能体开发底层方法论'},
+                        {name: 'Excel+AI 财务赋能：数据处理、分析、可视化全链路实战 New', date: '3月19-20日', location: '杭州', duration: '2天', deduction: '2', price: '4500', details: '塑造以数据为核心的业财融合思维'},
+                        {name: '基于AI场景落地的业财一体化数据体系建设 New', date: '3月19-20日', location: '深圳', duration: '2天', deduction: '3', price: '5800', details: '掌握AI落地业财的数据整合与治理核心框架'},
+                        {name: '基于AI场景落地的业财一体化数据体系建设 New', date: '3月24-25日', location: '上海', duration: '2天', deduction: '3', price: '5800', details: '掌握AI落地业财的数据整合与治理核心框架'},
+                        {name: 'Excel+AI 财务赋能：数据处理、分析、可视化全链路实战 New', date: '3月24-25日', location: '成都', duration: '2天', deduction: '2', price: '4500', details: '塑造以数据为核心的业财融合思维'},
+                        {name: '零代码财务智能体开发工坊 New', date: '3月26-27日', location: '南京', duration: '2天', deduction: '2', price: '4500', details: '低门槛掌握零代码财务智能体开发底层方法论'},
+                        {name: '基于AI场景落地的业财一体化数据体系建设 New', date: '3月26-27日', location: '青岛', duration: '2天', deduction: '3', price: '5800', details: '掌握AI落地业财的数据整合与治理核心框架'},
+                        {name: '重塑财务影响力：AI赋能沟通与协同新范式 New', date: '3月26-27日', location: '上海', duration: '2天', deduction: '2', price: '4500', details: '学习利用AI工具进行高效数据可视化与报告呈现'}
+                    ],
+                    online: [
+                        {name: 'AI智能办公实战应用 New', date: '2月2日起', location: '线上', duration: '5小时', deduction: '1', price: '3000', details: 'A/B类账号畅听，录播课程'},
+                        {name: '【热门回放】AI赋能Excel技能进阶实践 Hot', date: '1月5日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A/B类账号畅听，直播回放'},
+                        {name: '【热门回放】AI时代财务人的Python第一课：零基础入门数据分析与实战 Hot', date: '1月5日起', location: '线上', duration: '12小时', deduction: '2', price: '4500', details: 'A类账号畅听，录播课程'}
+                    ]
+                }
+            },
+            {
+                id: 'cost-management',
+                name: '成本管理',
+                description: '成本控制、成本分析与优化策略',
+                courses: {
+                    faceToFace: [
+                        {name: 'GD©极致成本训战班 New', date: '3月24-25日', location: '深圳', duration: '2天', deduction: '3', price: '5800', details: '解决成本规划源头问题，成本管控落地问题'}
+                    ],
+                    online: [
+                        {name: '成本分析体系课 New', date: '3月26日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A/B类账号畅听，直播+回放'},
+                        {name: '【热门回放】成本核算体系课 Hot', date: '3月3日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A/B类账号畅听，直播回放'}
+                    ]
+                }
+            },
+            {
+                id: 'internal-control',
+                name: '内控与风险管理',
+                description: '内部控制、风险管理体系建设与合规管理',
+                courses: {
+                    faceToFace: [
+                        {name: '高风险业务循环中的内控实务 Hot', date: '3月19-20日', location: '北京', duration: '2天', deduction: '2', price: '4500', details: '破解核心业务内控失效难题，提供精准解决方案'},
+                        {name: '全面风险管理与合规内控体系建设 New', date: '3月19-20日', location: '厦门', duration: '2天', deduction: '2', price: '4500', details: '深刻理解ERM、内部控制、合规管理三者的内在联系'},
+                        {name: '高风险业务循环中的内控实务 Hot', date: '3月24-25日', location: '上海', duration: '2天', deduction: '2', price: '4500', details: '破解核心业务内控失效难题，提供精准解决方案'}
+                    ],
+                    online: [
+                        {name: '业务场景化内控设计体系课 New', date: '3月12-13日', location: '线上', duration: '12小时', deduction: '2', price: '4500', details: 'A/B类账号畅听，直播+回放'},
+                        {name: '国企合规"穿透式管理"：从战略规划到执行落地的全案解析 New', date: '1月22-23日', location: '线上', duration: '9小时', deduction: '2', price: '4500', details: 'A类账号畅听，直播+回放'}
+                    ]
+                }
+            },
+            {
+                id: 'accounting-standards',
+                name: '会计准则与报表',
+                description: '会计准则更新、报表编制与披露实务',
+                courses: {
+                    faceToFace: [
+                        {name: '2026中国会计准则：新规盘点与重难点实务解析 New', date: '3月19-20日', location: '西安', duration: '2天', deduction: '1', price: '3000', details: '全面掌握新准则核心变化及对企业财报的关键影响'},
+                        {name: '2026中国会计准则：新规盘点与重难点实务解析 New', date: '3月19-20日', location: '上海', duration: '2天', deduction: '1', price: '3000', details: '全面掌握新准则核心变化及对企业财报的关键影响'},
+                        {name: '2026中国会计准则：新规盘点与重难点实务解析 New', date: '3月26-27日', location: '北京', duration: '2天', deduction: '1', price: '3000', details: '全面掌握新准则核心变化及对企业财报的关键影响'}
+                    ],
+                    online: [
+                        {name: '【热门回放】手把手教你轻松合并财务报表 Hot', date: '1月14日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A/B类账号畅听，直播回放'},
+                        {name: '【热门回放】集团海外合并报表编制实务 Hot', date: '2月4日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播回放'},
+                        {name: '【热门回放】上市公司年报编制与披露 Hot', date: '1月5日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播回放'}
+                    ]
+                }
+            },
+            {
+                id: 'funds-crossborder',
+                name: '资金与跨境财税',
+                description: '资金管理、跨境业务税务处理与外汇管理',
+                courses: {
+                    faceToFace: [
+                        {name: '跨境生意现金流攻略：从管资金到管外汇 New', date: '1月22-23日', location: '郑州', duration: '2天', deduction: '2', price: '4500', details: '建立系统化的跨境现金流管理框架'},
+                        {name: '跨境生意现金流攻略：从管资金到管外汇 New', date: '3月24-25日', location: '广州', duration: '2天', deduction: '2', price: '4500', details: '建立系统化的跨境现金流管理框架'}
+                    ],
+                    online: [
+                        {name: '出海企业财税合规综合学习计划 New', date: '1月22日起', location: '线上', duration: '12小时+', deduction: '5', price: '7800', details: '需独立付费或扣次扣费，录播课程'},
+                        {name: '【热门回放】战略价值型全球司库管理实务', date: '1月5日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播回放'},
+                        {name: '【热门回放】跨境资金运营与境外财资管理', date: '2月2日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播回放'},
+                        {name: '2026年宏观经济展望与投资策略 New', date: '1月6日', location: '线上', duration: '2小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播+回放'},
+                        {name: '2026年政府工作报告解读与政策展望 New', date: '3月10日', location: '线上', duration: '2小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播+回放'}
+                    ]
+                }
+            },
+            {
+                id: 'benchmark-learning',
+                name: '标杆学习',
+                description: '企业参访、案例学习与最佳实践分享',
+                courses: {
+                    faceToFace: [
+                        {name: '【标杆学习】走进九州通：支撑战略与经营的数智财经体系 New', date: '3月19-20日', location: '武汉', duration: '2天', deduction: '5', price: '7800', details: '学习财务共享中心建设与数字化落地路径'},
+                        {name: '向美的学习：导向利润的经营铁三角 New', date: '3月19-21日', location: '上海', duration: '3天', deduction: '10', price: '15800', details: '财务透视经营视角，经营规划×极致成本×绩效管理'}
+                    ],
+                    online: [
+                        {name: '【热门回放】对标世界一流：解码华为财务经营体系 Hot', date: '9月1日起', location: '线上', duration: '30小时', deduction: '3', price: '5800', details: '需独立付费或扣次扣费，直播回放'}
+                    ]
+                }
+            },
+            {
+                id: 'other',
+                name: '其他专题课程',
+                description: '其他专业财务、税务与综合能力课程',
+                courses: {
+                    faceToFace: [],
+                    online: [
+                        {name: '【热门回放】财务表达与汇报提升训练营 Hot', date: '1月21日起', location: '线上', duration: '10小时', deduction: '2', price: '4500', details: 'A/B类账号畅听，直播回放'},
+                        {name: '【热门回放】财务共享2.0：业财税资一体化共享中心的高效运营 Hot', date: '1月7日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播回放'},
+                        {name: '【热门回放】财务共享3.0：从集约管理走向数据价值 Hot', date: '2月11日起', location: '线上', duration: '6小时', deduction: '1', price: '3000', details: 'A类账号畅听，直播回放'}
+                    ]
+                }
+            }
+        ];
+        
+        // 渲染分类标签
+        const categoryTagsContainer = document.querySelector('.category-tags');
+        courseCategories.forEach(category => {
+            const tag = document.createElement('div');
+            tag.className = 'category-tag';
+            tag.textContent = category.name;
+            tag.dataset.categoryId = category.id;
+            tag.addEventListener('click', () => {
+                // 滚动到对应分类
+                const categoryElement = document.getElementById(`category-${category.id}`);
+                if (categoryElement) {
+                    categoryElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    
+                    // 高亮当前分类标签
+                    document.querySelectorAll('.category-tag').forEach(t => t.classList.remove('active'));
+                    tag.classList.add('active');
+                }
+            });
+            categoryTagsContainer.appendChild(tag);
+        });
+        
+        // 渲染课程分类区域
+        const coursesContainer = document.getElementById('courses-container');
+        
+        courseCategories.forEach(category => {
+            const section = document.createElement('div');
+            section.className = 'category-section';
+            section.id = `category-${category.id}`;
+            
+            // 计算课程总数
+            const totalCourses = category.courses.faceToFace.length + category.courses.online.length;
+            
+            // 创建分类头部
+            const categoryHeader = document.createElement('div');
+            categoryHeader.className = 'category-header';
+            categoryHeader.innerHTML = `
+                <h3>${category.name}</h3>
+                <div class="course-count">${totalCourses} 门课程</div>
+            `;
+            
+            // 创建标签页
+            const courseTabs = document.createElement('div');
+            courseTabs.className = 'course-tabs';
+            
+            const faceToFaceTab = document.createElement('div');
+            faceToFaceTab.className = 'course-tab active';
+            faceToFaceTab.textContent = `面授课程 (${category.courses.faceToFace.length})`;
+            faceToFaceTab.addEventListener('click', () => {
+                courseTabs.querySelectorAll('.course-tab').forEach(t => t.classList.remove('active'));
+                faceToFaceTab.classList.add('active');
+                faceToFaceContent.classList.add('active');
+                onlineContent.classList.remove('active');
+            });
+            
+            const onlineTab = document.createElement('div');
+            onlineTab.className = 'course-tab';
+            onlineTab.textContent = `线上课程 (${category.courses.online.length})`;
+            onlineTab.addEventListener('click', () => {
+                courseTabs.querySelectorAll('.course-tab').forEach(t => t.classList.remove('active'));
+                onlineTab.classList.add('active');
+                onlineContent.classList.add('active');
+                faceToFaceContent.classList.remove('active');
+            });
+            
+            courseTabs.appendChild(faceToFaceTab);
+            courseTabs.appendChild(onlineTab);
+            
+            // 创建面授课程内容
+            const faceToFaceContent = document.createElement('div');
+            faceToFaceContent.className = 'course-content active';
+            
+            if (category.courses.faceToFace.length > 0) {
+                let tableHTML = `
+                    <table class="course-table">
+                        <thead>
+                            <tr>
+                                <th width="35%">课程名称</th>
+                                <th width="10%">日期</th>
+                                <th width="10%">地点</th>
+                                <th width="10%">天数</th>
+                                <th width="10%">扣次</th>
+                                <th width="10%">价格</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                `;
+                
+                category.courses.faceToFace.forEach(course => {
+                    tableHTML += `
+                        <tr>
+                            <td>
+                                <div class="course-name">${course.name}</div>
+                                <div class="course-details">${course.details}</div>
+                                <div><span class="course-type type-face-to-face">面授</span></div>
+                            </td>
+                            <td>${course.date}</td>
+                            <td>${course.location}</td>
+                            <td>${course.duration}</td>
+                            <td class="deduction">${course.deduction}</td>
+                            <td class="price">¥${course.price}</td>
+                        </tr>
+                    `;
+                });
+                
+                tableHTML += `</tbody></table>`;
+                faceToFaceContent.innerHTML = tableHTML;
+            } else {
+                faceToFaceContent.innerHTML = '<p style="padding: 20px; text-align: center; color: #999;">本季度暂无相关面授课程</p>';
+            }
+            
+            // 创建线上课程内容
+            const onlineContent = document.createElement('div');
+            onlineContent.className = 'course-content';
+            
+            if (category.courses.online.length > 0) {
+                let tableHTML = `
+                    <table class="course-table">
+                        <thead>
+                            <tr>
+                                <th width="35%">课程名称</th>
+                                <th width="10%">日期</th>
+                                <th width="10%">形式</th>
+                                <th width="10%">时长</th>
+                                <th width="10%">扣次</th>
+                                <th width="10%">价格</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                `;
+                
+                category.courses.online.forEach(course => {
+                    tableHTML += `
+                        <tr>
+                            <td>
+                                <div class="course-name">${course.name}</div>
+                                <div class="course-details">${course.details}</div>
+                                <div><span class="course-type type-online">线上</span></div>
+                            </td>
+                            <td>${course.date}</td>
+                            <td>${course.location}</td>
+                            <td>${course.duration}</td>
+                            <td class="deduction">${course.deduction}</td>
+                            <td class="price">¥${course.price}</td>
+                        </tr>
+                    `;
+                });
+                
+                tableHTML += `</tbody></table>`;
+                onlineContent.innerHTML = tableHTML;
+            } else {
+                onlineContent.innerHTML = '<p style="padding: 20px; text-align: center; color: #999;">本季度暂无相关线上课程</p>';
+            }
+            
+            // 组装所有部分
+            section.appendChild(categoryHeader);
+            section.appendChild(courseTabs);
+            section.appendChild(faceToFaceContent);
+            section.appendChild(onlineContent);
+            
+            coursesContainer.appendChild(section);
+        });
+        
+        // 默认高亮第一个分类标签
+        if (categoryTagsContainer.firstChild) {
+            categoryTagsContainer.firstChild.classList.add('active');
+        }
+    </script>
+</body>
+</html>
